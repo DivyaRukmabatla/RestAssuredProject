@@ -1,0 +1,8 @@
+package com.api.base;
+
+public class BaseService {//wrapper for rest assured this where abstraction comes 
+	//BASE URI
+	//Responsible for creating the request 
+	//Handling the response 
+
+}
