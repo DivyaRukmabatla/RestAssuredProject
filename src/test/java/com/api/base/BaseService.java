@@ -12,7 +12,7 @@ public class BaseService {
 	//Responsible for creating the request 
 	//Handling the response 
 	//below is the constant which are written in upper case and declared as Final and can be static in variables not methods  
-	private static final String BASE_URL = "https://64.227.160.186.8080";
+	private static final String BASE_URL = "http://64.227.160.186:8080/api/test";
 	private RequestSpecification requestSpecification;
 	//RequestSpecification is an interface we can't create object
 	//To initialize the instance variable requestSpecification
@@ -26,9 +26,5 @@ public class BaseService {
 		//"""""""""""""""""
 		
 	}
-	
-	
-	
-	
 	
 } 
